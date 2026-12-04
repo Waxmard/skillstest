@@ -1,3 +1,5 @@
+> **Archived.** This repository is no longer maintained.
+
 # Programming Assignment #1
 
 ### This project takes screenshots from an Android phone (and their respective xml files) and outputs the same screenshots with their leaf-level components highlighted in yellow boxes.
